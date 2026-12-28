@@ -777,3 +777,7 @@ small {
   font-size: .875rem;
   margin-bottom: 3rem;
 }
+
+.sabbatical {
+  display: none;
+}
